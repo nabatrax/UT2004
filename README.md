@@ -271,59 +271,14 @@ Select-String -Path ".\User.ini" `
 
 Previously assigned client keybindings will remain in `User.ini`.
 
-## Release Notes
-
-### V1.0 — Initial Release
-
-- Implemented automatic Ballistic Weapons control registration.
-- Implemented replicated client-side interaction initialization.
-- Implemented temporary native controls menu substitution.
-- Implemented automatic controls menu restoration.
-- Implemented duplicate interaction prevention.
-- Implemented diagnostic logging.
-- Verified server-to-client package distribution.
-- Verified operation without Ballistic.int.
-- Verified repeated initialization and cleanup.
-- Verified configuration restoration.
-- Verified keybinding persistence across connections.
-- Successfully compiled with zero errors and zero warnings.
-
-## Validation
-
-| Test | Status |
-| --- | --- |
-| UnrealScript compilation | Passed |
-| WebAdmin integration | Passed |
-| Automatic package distribution | Passed |
-| Client-side actor replication | Passed |
-| Automatic interaction initialization | Passed |
-| Native controls menu integration | Passed |
-| Operation without Ballistic.int | Passed |
-| Disconnect cleanup | Passed |
-| Original configuration restoration | Passed |
-| Repeated initialization and cleanup | Passed |
-| Keybinding configuration | Passed |
-| Keybinding persistence | Passed |
-| Reconnection | Passed |
-| Duplicate control entry verification | Pending |
-| Completely untouched client | Pending |
-
 ## Known Limitations
 
 - Designed and tested specifically for Ballistic Weapons 2.5.
-- Compatibility with other mods that replace the native controls
-  menu has not been verified.
+- **Compatibility with other mods that replace the native controls
+  menu has not been verified.**
 - Abnormal disconnection and crash recovery have not been fully tested.
 - Independent validation on a completely untouched UT2004 client
   remains pending.
-
-## Versioning
-
-The V1 package should remain unchanged following distribution.
-
-Future modifications should use a new package name, such as
-`BWControlSupportV2`, to prevent package mismatch errors with
-existing client caches.
 
 ## Credits
 
